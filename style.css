@@ -1,0 +1,20 @@
+.card-footer .btn-card {
+            background-color: #a370f7;
+            border-color: #a370f7;
+            color: #fff;
+        }
+        .card-footer .btn-card:hover {
+            background-color: #8b50f5;
+            border-color: #8b50f5;
+            color: #fff;
+        }
+        .card-footer .btn-card-teal {
+            background-color: #1aa179;
+            border-color: #1aa179;
+            color: #fff;
+        }
+        .card-footer .btn-card-teal:hover {
+            background-color: #158060;
+            border-color: #158060;
+            color: #fff;
+        }
