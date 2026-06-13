@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <title>Listar Alunas</title>
+</head>
+<!-- Navbar -->
+    <div id="navbar-placeholder"></div>
+
+    <script>
+        fetch('../components/navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Erro ao carregar a navbar:', error));
+    </script>
+<body>
+    <h3 class="pt-4">Alunas Cadastradas</h3> 
+    <button class="btn btn-primary mb-3" onclick="window.location.href='cadastrar.html'">Cadastrar Nova Aluna</button>
+    <div class="container mt-4">
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Telefone</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Maria Silva</td>
+                <td>maria.silva@email.com</td>
+                <td>(11) 99999-9999</td>
+                <td>
+                    <a href="/alunos/editar/1" class="btn btn-sm btn-primary">Editar</a>
+                    <a href="/alunos/excluir/1" class="btn btn-sm btn-danger">Excluir</a>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ana Souza</td>
+                <td>ana.souza@email.com</td>
+                <td>(11) 98888-8888</td>
+                <td>
+                    <a href="/alunos/editar/2" class="btn btn-sm btn-primary">Editar</a>
+                    <a href="/alunos/excluir/2" class="btn btn-sm btn-danger">Excluir</a>
+                </td>
+            </tr>
+             <tr>
+                <td>3</td>
+                <td>Carla Pereira</td>
+                <td>carla.pereira@email.com</td>
+                <td>(11) 97777-7777</td>
+                <td>
+                    <a href="/alunos/editar/3" class="btn btn-sm btn-primary">Editar</a>
+                    <a href="/alunos/excluir/3" class="btn btn-sm btn-danger">Excluir</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+</body>
+<!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+        fetch('../components/footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Erro ao carregar o footer:', error));
+    </script>
+</html>
