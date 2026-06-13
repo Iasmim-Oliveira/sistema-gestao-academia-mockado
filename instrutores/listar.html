@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <title>Listar Instrutoras</title>
+</head>
+<!-- Navbar -->
+    <div id="navbar-placeholder"></div>
+
+    <script>
+        fetch('../components/navbar.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navbar-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Erro ao carregar a navbar:', error));
+    </script>
+<body>
+    <div class="container mt-4">
+    <h3 class="pt-4">Instrutoras Cadastradas</h3>
+    <button class="btn btn-primary mb-3" onclick="window.location.href='cadastrar.html'">Cadastrar Nova Instrutora</button>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Especialidade</th>
+                <th>Email</th>
+                <th>Telefone</th>
+                <th>Turno</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Maria Silva</td>
+                <td>Personal Trainer</td>
+                <td>maria.silva@email.com</td>
+                <td>(11) 99999-9999</td>
+                <td>Manhã</td>
+                <td>
+                    <a href="/instrutores/editar/1" class="btn btn-sm btn-primary">Editar</a>
+                    <a href="/instrutores/excluir/1" class="btn btn-sm btn-danger">Excluir</a>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ana Souza</td>
+                <td>Instrutora de Yoga</td>
+                <td>ana.souza@email.com</td>
+                <td>(11) 98888-8888</td>
+                <td>Tarde</td>
+                <td>
+                    <a href="/instrutores/editar/2" class="btn btn-sm btn-primary">Editar</a>
+                    <a href="/instrutores/excluir/2" class="btn btn-sm btn-danger">Excluir</a>
+                </td>
+            </tr>
+             <tr>
+                <td>3</td>
+                <td>Carla Pereira</td>
+                <td>Instrutora de Pilates</td>
+                <td>carla.pereira@email.com</td>
+                <td>(11) 97777-7777</td>
+                <td>Noite</td>
+                <td>
+                    <a href="/instrutores/editar/3" class="btn btn-sm btn-primary">Editar</a>
+                    <a href="/instrutores/excluir/3" class="btn btn-sm btn-danger">Excluir</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+</body>
+<!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script>
+        fetch('../components/footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            })
+            .catch(error => console.error('Erro ao carregar o footer:', error));
+    </script>
+</html>
