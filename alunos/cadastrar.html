@@ -31,12 +31,25 @@
                         <input type="text" class="form-control" id="nome" name="nome" required>
                     </div>
                     <div class="mb-3">
+                        <label for="email" class="form-label">CPF</label>
+                        <input type="text" class="form-control" id="email" name="email" required>
+                    </div>
+                    <div class="mb-3">
                         <label for="email" class="form-label">Email</label>
                         <input type="email" class="form-control" id="email" name="email" required>
                     </div>
                     <div class="mb-3">
                         <label for="telefone" class="form-label">Telefone</label>
                         <input type="tel" class="form-control" id="telefone" name="telefone">
+                    </div>
+                    <div class="mb-3">
+                        <label for="data_nascimento" class="form-label">Plano contratado</label>
+                        <select class="form-select" id="data_nascimento" name="data_nascimento" required>
+                            <option value="">Selecione o plano</option>
+                            <option value="plano_basico">Plano Básico</option>
+                            <option value="plano_premium">Plano Premium</option>
+                            <option value="plano_vip">Plano VIP</option>
+                        </select>
                     </div>
                     <button type="submit" class="btn btn-primary w-100">Cadastrar</button>
                 </form>

@@ -19,16 +19,18 @@
             .catch(error => console.error('Erro ao carregar a navbar:', error));
     </script>
 <body>
-    <h3 class="pt-4">Alunas Cadastradas</h3> 
-    <button class="btn btn-primary mb-3" onclick="window.location.href='cadastrar.html'">Cadastrar Nova Aluna</button>
     <div class="container mt-4">
+    <h3 class="pt-4">Alunas Cadastradas</h3>
+    <button class="btn btn-primary mb-3" onclick="window.location.href='cadastrar.html'">Cadastrar Nova Aluna</button>
     <table class="table table-striped">
         <thead>
             <tr>
                 <th>ID</th>
                 <th>Nome</th>
+                <th>CPF</th>
                 <th>Email</th>
                 <th>Telefone</th>
+                <th>Plano</th>
                 <th>Ações</th>
             </tr>
         </thead>
@@ -36,8 +38,10 @@
             <tr>
                 <td>1</td>
                 <td>Maria Silva</td>
+                <td>123.456.789-00</td>
                 <td>maria.silva@email.com</td>
                 <td>(11) 99999-9999</td>
+                <td>Plano Básico</td>
                 <td>
                     <a href="/alunos/editar/1" class="btn btn-sm btn-primary">Editar</a>
                     <a href="/alunos/excluir/1" class="btn btn-sm btn-danger">Excluir</a>
@@ -46,8 +50,10 @@
             <tr>
                 <td>2</td>
                 <td>Ana Souza</td>
+                <td>987.654.321-00</td>
                 <td>ana.souza@email.com</td>
                 <td>(11) 98888-8888</td>
+                <td>Plano Premium</td>
                 <td>
                     <a href="/alunos/editar/2" class="btn btn-sm btn-primary">Editar</a>
                     <a href="/alunos/excluir/2" class="btn btn-sm btn-danger">Excluir</a>
@@ -56,8 +62,10 @@
              <tr>
                 <td>3</td>
                 <td>Carla Pereira</td>
+                <td>555.666.777-88</td>
                 <td>carla.pereira@email.com</td>
                 <td>(11) 97777-7777</td>
+                <td>Plano VIP</td>
                 <td>
                     <a href="/alunos/editar/3" class="btn btn-sm btn-primary">Editar</a>
                     <a href="/alunos/excluir/3" class="btn btn-sm btn-danger">Excluir</a>
